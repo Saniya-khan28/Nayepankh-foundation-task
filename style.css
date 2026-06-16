@@ -79,11 +79,11 @@ body.dark .point p {
   font-weight: bold;
   display: flex;
   align-items: center; 
-  gap: 10px;
+  gap: 12px;
 }
 
 .logo-img {
-  height: 45px;
+  height: 80px;
   width: auto;
   object-fit: contain;
 }
